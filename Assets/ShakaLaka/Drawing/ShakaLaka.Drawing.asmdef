@@ -1,0 +1,18 @@
+{
+    "name": "ShakaLaka.Drawing",
+    "rootNamespace": "ShakaLaka.Drawing",
+    "references": [
+        "ShakaLaka.Core",
+        "ShakaLaka.Layout",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,28 @@
+{
+    "name": "ShakaLaka.Editor",
+    "rootNamespace": "ShakaLaka.Editor",
+    "references": [
+        "ShakaLaka.Core",
+        "ShakaLaka.Drawing",
+        "ShakaLaka.Characters",
+        "ShakaLaka.AR",
+        "ShakaLaka.App",
+        "ShakaLaka.Release",
+        "UnityEngine.UI",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Management",
+        "Unity.XR.Management.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

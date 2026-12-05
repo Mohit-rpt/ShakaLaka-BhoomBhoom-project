@@ -1,0 +1,20 @@
+{
+    "name": "ShakaLaka.AR",
+    "rootNamespace": "ShakaLaka.AR",
+    "references": [
+        "ShakaLaka.Core",
+        "ShakaLaka.Characters",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.XR.CoreUtils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

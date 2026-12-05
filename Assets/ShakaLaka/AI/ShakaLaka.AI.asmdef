@@ -1,0 +1,17 @@
+{
+    "name": "ShakaLaka.AI",
+    "rootNamespace": "ShakaLaka.AI",
+    "references": [
+        "ShakaLaka.Core",
+        "ShakaLaka.Characters"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

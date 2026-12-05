@@ -1,0 +1,26 @@
+{
+    "name": "ShakaLaka.App",
+    "rootNamespace": "ShakaLaka.App",
+    "references": [
+        "ShakaLaka.Core",
+        "ShakaLaka.Drawing",
+        "ShakaLaka.AI",
+        "ShakaLaka.Characters",
+        "ShakaLaka.AR",
+        "ShakaLaka.Creations",
+        "ShakaLaka.Device",
+        "ShakaLaka.Layout",
+        "ShakaLaka.Quality",
+        "ShakaLaka.Settings",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

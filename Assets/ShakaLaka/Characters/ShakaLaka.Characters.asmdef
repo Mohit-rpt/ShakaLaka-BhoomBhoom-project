@@ -1,0 +1,17 @@
+{
+    "name": "ShakaLaka.Characters",
+    "rootNamespace": "ShakaLaka.Characters",
+    "references": [
+        "ShakaLaka.Core",
+        "glTFast"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

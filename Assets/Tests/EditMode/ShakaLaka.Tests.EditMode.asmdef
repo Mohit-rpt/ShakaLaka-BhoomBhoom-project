@@ -1,0 +1,35 @@
+{
+    "name": "ShakaLaka.Tests.EditMode",
+    "rootNamespace": "ShakaLaka.Tests",
+    "references": [
+        "ShakaLaka.Core",
+        "ShakaLaka.Drawing",
+        "ShakaLaka.Characters",
+        "ShakaLaka.AI",
+        "ShakaLaka.AR",
+        "ShakaLaka.Creations",
+        "ShakaLaka.Device",
+        "ShakaLaka.Layout",
+        "ShakaLaka.Quality",
+        "ShakaLaka.Release",
+        "ShakaLaka.Settings",
+        "ShakaLaka.App",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

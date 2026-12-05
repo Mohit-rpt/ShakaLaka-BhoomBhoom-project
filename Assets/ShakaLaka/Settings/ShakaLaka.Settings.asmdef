@@ -1,0 +1,16 @@
+{
+    "name": "ShakaLaka.Settings",
+    "rootNamespace": "ShakaLaka.Settings",
+    "references": [
+        "ShakaLaka.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
